@@ -1,11 +1,11 @@
 
 <options>
 	<title>Lineage II Interlude</title>
-	<uid>{61447EFB-4147677F-94E9362A-03146659-375C557A}</uid>
+	<uid>{61447EFB-4147677F-94E9362A-03146659-375C557A-PIDOR}</uid>
 	<options>http://proxyserverupd.fastmsg.ru/updt/int/options.xml</options>
 	<news>http://api.dalam.world/launcher/int/index.php</news>
 	<patchlist>http://proxyserverupd.fastmsg.ru/updt/int/patchlist.xml</patchlist>
-	<updater>http://bohpts.ru/DalamWorld.exe</updater>
+	<updater>http://lob.bohpts.ru/pipipipidododododrrrrrrr/DalamWorld.exe</updater>
 	<full_check>
 		<reload_patchlist/>
 	</full_check>
