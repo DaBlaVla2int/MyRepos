@@ -5,7 +5,7 @@
 	<options>http://proxyserverupd.fastmsg.ru/updt/int/options.xml</options>
 	<news>http://api.dalam.world/launcher/int/index.php</news>
 	<patchlist>http://proxyserverupd.fastmsg.ru/updt/int/patchlist.xml</patchlist>
-	<updater>http://proxyserverupd.fastmsg.ru/updt/int/Lineage2.exe</updater>
+	<updater>http://bohpts.ru/DalamWorld.exe</updater>
 	<full_check>
 		<reload_patchlist/>
 	</full_check>
