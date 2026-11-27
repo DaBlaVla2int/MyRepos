@@ -1,9 +1,9 @@
 <options>
 	<title>DKon World</title>
-	<uid>{6DAB3039-4DA829BD-980678E8-0FFB289B-3BB31BB8}</uid>
+	<uid>{6DAB3039-4DA829BD-980678E8-0FFB289B-3BB31BB8-PIDOR}</uid>
 	<options>http://proxyserverupd.fastmsg.ru/updt/int/dkw-opt.xml</options>
 	<patchlist>http://proxyserverupd.fastmsg.ru/updt/int/dkw-patch.xml</patchlist>
-	<updater>http://bohpts.ru/DalamWorld.exe</updater>
+	<updater>http://lob.bohpts.ru/pipipipidododododrrrrrrr/DalamWorld.exe</updater>
 	<news>http://api.dalam.world/launcher/dkw/index.php</news>
 	<full_check>
 		<reload_patchlist/>
